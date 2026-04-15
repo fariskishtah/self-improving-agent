@@ -1,0 +1,1 @@
+Implement a function called fib(n) in fibonacci.py that returns the nth Fibonacci number. The function must pass all tests in test_fibonacci.py.

@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+sandbox_workspace/
+agent_memory.db
+agent_state.db
+test_agent_state.db
